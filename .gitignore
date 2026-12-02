@@ -5,6 +5,7 @@
 target
 in.txt
 input.txt
+inp*.txt
 ex*.txt
 *.hi
 *.o
